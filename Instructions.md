@@ -13,7 +13,7 @@ Open R studio. Install all requested packages (see previous page)
 
  - You should now have R and R-Studio on your computer. Go into the folder and double click the project file, `Step0_Core_PROJECTFILE.Rproj`
 
-#### Edit 0_Global_Parameters.R
+### Edit 0_Global_Parameters.R
 
  - Go to the files tab and open the global parameters.
  - Edit dir_main to be the location of the overall github project folder on your computer
@@ -26,7 +26,7 @@ e.g.  for me:
 
  - You probably don't need to edit anything, but have a look
 
-#### Run each step
+### Run each step
 
 Starting with step 2, open each step in term - change any answers as appropriate and press run!
 
